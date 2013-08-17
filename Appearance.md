@@ -1,19 +1,19 @@
-*tintColor
-*strokeColor
-*fillTopColor
-*fillBottomColor
-*glossShadowColor
-*glossShadowOffset
-*glossShadowBlurRadius
-*borderWidth
-*arrowBase
-*arrowHeight
-*outerShadowColor
-*outerShadowBlurRadius
-*outerShadowOffset
-*outerCornerRadius
-*innerShadowColor
-*innerShadowBlurRadius
-*innerShadowOffset
-*innerCornerRadius
-*viewContentInsets
+* tintColor
+* strokeColor
+* fillTopColor
+* fillBottomColor
+* glossShadowColor
+* glossShadowOffset
+* glossShadowBlurRadius
+* borderWidth
+* arrowBase
+* arrowHeight
+* outerShadowColor
+* outerShadowBlurRadius
+* outerShadowOffset
+* outerCornerRadius
+* innerShadowColor
+* innerShadowBlurRadius
+* innerShadowOffset
+* innerCornerRadius
+* viewContentInsets
