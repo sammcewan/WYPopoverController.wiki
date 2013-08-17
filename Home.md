@@ -1,6 +1,6 @@
 Welcome to the WYPopoverController wiki!
 
-Pages
-========
-* Home
-* Appearance (see [Appearance](https://github.com/nicolaschengdev/WYPopover/wiki/Appearance))
+## Pages
+
+* [Home](https://github.com/nicolaschengdev/WYPopover/wiki/Home)
+* [Appearance](https://github.com/nicolaschengdev/WYPopover/wiki/Appearance)
