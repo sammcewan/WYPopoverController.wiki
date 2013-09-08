@@ -1,9 +1,9 @@
 **Version 0.1.2** @ 8.9.13
 
 - Added support keyboard show / hide.
-- Added minOuterCornerRadius appearance property.
+- Added `minOuterCornerRadius` appearance property.
 - Fixed performance.
-- Fixed generation of colors from tintColor.
+- Fixed generation of colors from `tintColor`.
 - Replaced device orientation change notification by interface orientation change notification.
 
 **Version 0.1.1** @ 31.8.13
