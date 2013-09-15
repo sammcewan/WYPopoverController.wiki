@@ -1,3 +1,10 @@
+**Version 0.1.3** @ 15.9.13
+
+- Added iOS7 support with default theme colors.
+- Added `innerStrokeColor` and `outerStrokeColor` ( credits to [shkutkov](https://github.com/shkutkov) ).
+- Fixed size of the view controller’s view while displayed in a popover.
+- Property `strokeColor` was deprecated.
+
 **Version 0.1.2** @ 8.9.13
 
 - Added support keyboard show / hide.
