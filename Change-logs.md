@@ -1,3 +1,9 @@
+**Version 0.1.4** @ 18.9.13
+
+- Added `popoverContentSize` getter and setter ( credits to [stephanheilner](https://github.com/stephanheilner) ).
+- Fixed build support with iOS 6 SDK ( credits to [bizz84](https://github.com/bizz84) ).
+- Fixed drawing glitches with iOS 7.
+
 **Version 0.1.3** @ 15.9.13
 
 - Added iOS7 support with default theme colors.
