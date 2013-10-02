@@ -1,3 +1,9 @@
+**Version 0.1.5** @ 2.10.13
+
+- Added ability to change overlay background color ( credits to [shkutkov](https://github.com/shkutkov) ).
+- Fixed few compile warnings.
+- Fixed potential keyboard observer crash when popover is released ( credits to [cbess](https://github.com/cbess) ).
+
 **Version 0.1.4** @ 18.9.13
 
 - Added `popoverContentSize` getter and setter ( credits to [stephanheilner](https://github.com/stephanheilner) ).
