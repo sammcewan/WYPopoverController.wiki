@@ -1,3 +1,13 @@
+**Version 0.1.6** @ 11.10.2013
+
+- Replaced `-popoverControllerShouldDismiss:` by `-popoverControllerShouldDismissPopover:` on delegate
+- Replaced `-popoverControllerDidDismiss:` by `-popoverControllerDidDismissPopover:` on delegate
+- Added `-popoverController:willRepositionPopoverToRect:inView:` on delegate
+- Automatic use of `edgesForExtendedLayout = UIExtendedEdgeNone` on view controllers embed in an `UINavigationController` with iOS7
+- Added *none* arrow direction ~> popover is always centered on screen ( credits to [scastria](https://github.com/scastria) )
+- Added convenient `-presentPopoverAsDialogAnimated:` method in order to present popover without any arrow direction and anchored view needed ( credits to [scastria](https://github.com/scastria) )
+- Fixed unspecified popover content size when it is used with `UINavigationController` on iOS7
+
 **Version 0.1.5** @ 2.10.13
 
 - Added ability to change overlay background color ( credits to [shkutkov](https://github.com/shkutkov) ).
