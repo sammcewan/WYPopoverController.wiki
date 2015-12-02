@@ -2,4 +2,4 @@ Welcome to the WYPopoverController wiki!
 
 #### Pages
 
-* [Change logs](https://github.com/nicolaschengdev/WYPopover/wiki/Change-logs)
+* [Change logs](https://github.com/sammcewan/WYPopover/wiki/Change-logs)
