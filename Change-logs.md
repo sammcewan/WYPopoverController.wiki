@@ -1,3 +1,7 @@
+**Version 0.3.9** @ 02/02/2016
+- Fixed incorrect popover offset in case if keyboard is visible
+- Restored possibility to resize popover (credits to [nionguyen](https://github.com/nionguyen))
+
 **Version 0.3.8** @ 14/05/2015
 
 **Version 0.3.7** @ 15/02/2015
